@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Pratinjau arsitektur sistem informasi dan topologi jaringan">
+  <defs>
+    <radialGradient id="eg3" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#C8622E" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#1A110C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="eglass3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFEAD2" stop-opacity="0.12"/>
+      <stop offset="60%" stop-color="#281911" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#150C08" stop-opacity="0.94"/>
+    </linearGradient>
+    <linearGradient id="ecopper3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5AE63"/>
+      <stop offset="100%" stop-color="#C8622E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="#160E0A"/>
+  <rect width="800" height="500" fill="url(#eg3)"/>
+  <path d="M220 250 C 290 250, 290 155, 360 155" fill="none" stroke="url(#ecopper3)" stroke-width="2.5"/>
+  <path d="M220 250 C 290 250, 290 345, 360 345" fill="none" stroke="#D9A45B" stroke-opacity="0.24" stroke-width="2"/>
+  <path d="M480 155 C 535 155, 535 250, 580 250" fill="none" stroke="url(#ecopper3)" stroke-width="2.5"/>
+  <path d="M480 345 C 535 345, 535 250, 580 250" fill="none" stroke="#D9A45B" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="84" y="202" width="136" height="96" rx="20" fill="url(#eglass3)" stroke="#D9A45B" stroke-opacity="0.22"/>
+  <rect x="340" y="106" width="140" height="98" rx="20" fill="url(#eglass3)" stroke="#D9A45B" stroke-opacity="0.4" stroke-width="1.5"/>
+  <rect x="340" y="296" width="140" height="98" rx="20" fill="url(#eglass3)" stroke="#D9A45B" stroke-opacity="0.18"/>
+  <rect x="580" y="202" width="136" height="96" rx="20" fill="url(#eglass3)" stroke="#D9A45B" stroke-opacity="0.28"/>
+  <circle cx="116" cy="234" r="8" fill="#C8622E"/>
+  <rect x="110" y="256" width="84" height="10" rx="5" fill="#F6EFE6" fill-opacity="0.7"/>
+  <circle cx="372" cy="138" r="8" fill="#E5AE63"/>
+  <rect x="366" y="160" width="88" height="10" rx="5" fill="#F6EFE6" fill-opacity="0.78"/>
+  <circle cx="372" cy="328" r="8" fill="#8E7B6A"/>
+  <rect x="366" y="350" width="88" height="10" rx="5" fill="#BBA998" fill-opacity="0.45"/>
+  <circle cx="612" cy="234" r="8" fill="#D9A45B"/>
+  <rect x="606" y="256" width="84" height="10" rx="5" fill="#F6EFE6" fill-opacity="0.76"/>
+</svg>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Daftar proyek dan studi kasus tim RAMSLEY di bidang Web Development, UI/UX Design, Information Systems, dan Networking.">
+  <title>Projects — RAMSLEY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <script src="js/navigation.js" defer></script>
+  <script src="js/projects.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="nav-pill nav-pill-brand">
+        <a href="index.html" class="brand-logo" aria-label="RAMSLEY Beranda">
+          <span class="brand-emblem" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2"></polygon>
+              <polyline points="12 22 12 12 21 7"></polyline>
+              <line x1="12" y1="12" x2="3" y2="7"></line>
+            </svg>
+          </span>
+          <span>RAMSLEY</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-card reveal">
+          <span class="eyebrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+            </svg>
+            <span>PORTOFOLIO KARYA</span>
+          </span>
+          <h1>Selected <span class="text-accent">Projects</span></h1>
+          <p>
+            Kumpulan proyek tim RAMSLEY yang disajikan sebagai studi kasus terstruktur.
+            Gunakan filter kategori di bawah untuk menelusuri proyek berdasarkan bidangnya.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="notice-badge reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="12"></line>
+            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+          </svg>
+          <span>Data contoh: Perbarui daftar proyek pada file <code>js/projects.js</code> sesuai proyek nyata tim.</span>
+        </div>
+
+        <div class="reveal">
+          <div class="filter-bar" role="group" aria-label="Filter kategori proyek" id="project-filters">
+            <button type="button" class="filter-btn is-active" data-category="All" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-category="Web Development" aria-pressed="false">Web Development</button>
+            <button type="button" class="filter-btn" data-category="UI/UX Design" aria-pressed="false">UI/UX Design</button>
+            <button type="button" class="filter-btn" data-category="Information Systems" aria-pressed="false">Information Systems</button>
+            <button type="button" class="filter-btn" data-category="Networking" aria-pressed="false">Networking</button>
+            <button type="button" class="filter-btn" data-category="Other" aria-pressed="false">Other</button>
+          </div>
+        </div>
+
+        <p id="projects-status" class="sr-only" aria-live="polite"></p>
+
+        <div id="projects-grid" class="grid grid-projects reveal">
+          <noscript>
+            <p>Aktifkan JavaScript untuk menampilkan dan menyaring daftar proyek dari <code>js/projects.js</code>.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-subtle">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <h2>Punya Ide atau Ingin Berkolaborasi?</h2>
+            <p>Hubungi tim RAMSLEY untuk berdiskusi mengenai proyek akademik maupun pengembangan digital.</p>
+          </div>
+          <a href="contact.html" class="btn btn-primary btn-pill">
+            <span>Let's Connect</span>
+            <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-marquee">
+    <div class="container">
+      <div class="fm-top">
+        <div class="fm-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="brand-emblem" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2"></polygon>
+                <polyline points="12 22 12 12 21 7"></polyline>
+                <line x1="12" y1="12" x2="3" y2="7"></line>
+              </svg>
+            </span>
+            <span>RAMSLEY</span>
+          </a>
+          <p>
+            Portofolio digital tim bidang Teknologi Informasi. Fokus pada kolaborasi,
+            kualitas informasi, dan pengembangan solusi digital yang terstruktur.
+          </p>
+        </div>
+
+        <nav aria-label="Navigasi footer">
+          <h3 class="fm-col-title">Navigasi</h3>
+          <ul class="fm-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h3 class="fm-col-title">Informasi</h3>
+          <ul class="fm-links">
+            <li><a href="project-detail/project-1.html">Studi Kasus 1</a></li>
+            <li><a href="project-detail/project-2.html">Studi Kasus 2</a></li>
+            <li><a href="contact.html">Formulir Kontak</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div id="fm-marquee" class="fm-marquee" aria-hidden="true">
+      <div id="fm-track" class="fm-track"></div>
+    </div>
+
+    <div class="container">
+      <div class="fm-bottom">
+        <div class="fm-meta">
+          <span>&copy; <span data-current-year>2026</span> RAMSLEY Team.</span>
+          <span>Website statis — HTML5, CSS3, JavaScript vanilla.</span>
+        </div>
+
+        <div class="fm-controls">
+          <button
+            id="fm-pause-btn"
+            type="button"
+            class="fm-ctrl-circle"
+            aria-pressed="false"
+            aria-label="Jeda animasi wordmark"
+            title="Jeda / Putar animasi"
+          >
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="9" y1="5" x2="9" y2="19"></line>
+              <line x1="15" y1="5" x2="15" y2="19"></line>
+            </svg>
+          </button>
+
+          <button id="fm-top-btn" type="button" class="fm-top-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="19" x2="12" y2="5"></line>
+              <polyline points="5 12 12 5 19 12"></polyline>
+            </svg>
+            <span>Back to top</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

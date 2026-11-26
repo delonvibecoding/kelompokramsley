@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Pratinjau sistem desain komponen UI/UX Liquid Glass">
+  <defs>
+    <radialGradient id="eg2" cx="72%" cy="24%" r="68%">
+      <stop offset="0%" stop-color="#D9A45B" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#1A110C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="eglass2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFEAD2" stop-opacity="0.12"/>
+      <stop offset="60%" stop-color="#281911" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#150C08" stop-opacity="0.94"/>
+    </linearGradient>
+    <linearGradient id="ecopper2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5AE63"/>
+      <stop offset="100%" stop-color="#C8622E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="#160E0A"/>
+  <rect width="800" height="500" fill="url(#eg2)"/>
+  <rect x="74" y="64" width="300" height="372" rx="24" fill="url(#eglass2)" stroke="#D9A45B" stroke-opacity="0.24"/>
+  <rect x="404" y="64" width="322" height="174" rx="24" fill="url(#eglass2)" stroke="#D9A45B" stroke-opacity="0.24"/>
+  <rect x="404" y="262" width="322" height="174" rx="24" fill="url(#eglass2)" stroke="#D9A45B" stroke-opacity="0.16"/>
+  <circle cx="122" cy="122" r="22" fill="#1A110C" stroke="#D9A45B" stroke-opacity="0.35"/>
+  <circle cx="176" cy="122" r="22" fill="#F6EFE6"/>
+  <circle cx="230" cy="122" r="22" fill="#D9A45B"/>
+  <circle cx="284" cy="122" r="22" fill="#C8622E"/>
+  <rect x="102" y="176" width="244" height="52" rx="14" fill="#160E0A" fill-opacity="0.6" stroke="#D9A45B" stroke-opacity="0.18"/>
+  <rect x="102" y="244" width="244" height="52" rx="14" fill="#C8622E" fill-opacity="0.18" stroke="#D9A45B" stroke-opacity="0.34"/>
+  <rect x="102" y="324" width="136" height="42" rx="21" fill="#C8622E"/>
+  <rect x="250" y="324" width="96" height="42" rx="21" fill="#251811" stroke="#D9A45B" stroke-opacity="0.42"/>
+  <rect x="438" y="102" width="120" height="16" rx="8" fill="#D9A45B" fill-opacity="0.3"/>
+  <rect x="438" y="138" width="234" height="22" rx="6" fill="#F6EFE6" fill-opacity="0.86"/>
+  <rect x="438" y="174" width="196" height="12" rx="5" fill="#BBA998" fill-opacity="0.4"/>
+  <rect x="438" y="298" width="254" height="46" rx="23" fill="#22150E" stroke="#D9A45B" stroke-opacity="0.28"/>
+  <circle cx="565" cy="296" r="20" fill="url(#ecopper2)" stroke="#1A110C" stroke-width="4"/>
+  <rect x="520" y="366" width="90" height="6" rx="3" fill="#F6EFE6" fill-opacity="0.2"/>
+</svg>
