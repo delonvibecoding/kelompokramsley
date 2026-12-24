@@ -49,7 +49,8 @@ const teamMembers = [
     bio: "[Contoh deskripsi] Anggota tim RAMSLEY yang mendukung pengembangan teknis, pengujian lintas perangkat, dan jaringan komputer.",
     focus: ["Networking", "QA Testing", "Infrastructure"],
     skills: ["RAMSLEY Team"],
-    image: "",
+    image: "assets/images/team/lukas.jpg",
+    imagePosition: "center 70%",
     profileUrl: ""
   },
   {
